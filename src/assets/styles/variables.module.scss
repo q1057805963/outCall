@@ -1,0 +1,329 @@
+// ══════════════════════════════════════════════
+// 达成外呼系统 — 清新设计系统 (Fresh Botanical)
+// ══════════════════════════════════════════════
+// 灵感: 自然清新 · 薄荷绿为主色 · 柔和留白 · 精致排版
+
+// ── 品牌色 ──
+$brand-primary: #10b981;       // Emerald 500 — 清新主色
+$brand-primary-light: #34d399; // Emerald 400
+$brand-primary-dark: #059669;  // Emerald 600
+$brand-accent: #06b6d4;        // Cyan 500 — 冷调辅助
+$brand-accent-dark: #0891b2;   // Cyan 600
+$brand-warm: #f59e0b;          // Amber 500 — 暖色点缀
+
+// ── 基础色板 ──
+$blue: #1e3a5f;
+$light-blue: #2a4a6f;
+$red: #ef4444;
+$pink: #f472b6;
+$green: #22c55e;
+$tiffany: $brand-accent;
+$yellow: $brand-warm;
+$panGreen: #22c55e;
+
+// ── 默认深色侧栏 ──
+$menuText: #a3b8cc;
+$menuActiveText: $brand-primary-light;
+$menuBg: #1a2332;
+$menuHover: #243447;
+
+// ── 浅色侧栏 ──
+$menuLightBg: #ffffff;
+$menuLightHover: #f0fdf4;       // Emerald-50
+$menuLightText: #374151;        // Gray-700
+$menuLightActiveText: $brand-primary;
+
+// ── 布局 ──
+$base-sidebar-width: 210px;
+$sideBarWidth: 210px;
+
+// ── 深色菜单子项 ──
+$base-menu-color: #a3b8cc;
+$base-menu-color-active: #f0fdf4;
+$base-menu-background: #1a2332;
+$base-sub-menu-background: #111c27;
+$base-sub-menu-hover: #1e3040;
+
+// ── 组件语义色 ──
+$--color-primary: $brand-primary;
+$--color-success: #22c55e;
+$--color-warning: #f59e0b;
+$--color-danger: #ef4444;
+$--color-info: #64748b;
+
+:export {
+  menuText: $menuText;
+  menuActiveText: $menuActiveText;
+  menuBg: $menuBg;
+  menuHover: $menuHover;
+  menuLightBg: $menuLightBg;
+  menuLightHover: $menuLightHover;
+  menuLightText: $menuLightText;
+  menuLightActiveText: $menuLightActiveText;
+  sideBarWidth: $sideBarWidth;
+  blue: $blue;
+  lightBlue: $light-blue;
+  red: $red;
+  pink: $pink;
+  green: $green;
+  tiffany: $tiffany;
+  yellow: $yellow;
+  panGreen: $panGreen;
+  colorPrimary: $--color-primary;
+  colorSuccess: $--color-success;
+  colorWarning: $--color-warning;
+  colorDanger: $--color-danger;
+  colorInfo: $--color-info;
+}
+
+// ══════════════════════════════════════════════
+// CSS 自定义属性 — 亮色模式 (Fresh Botanical)
+// ══════════════════════════════════════════════
+:root {
+  /* 品牌色 */
+  --dc-brand: #{$brand-primary};
+  --dc-brand-light: #{$brand-primary-light};
+  --dc-brand-dark: #{$brand-primary-dark};
+  --dc-accent: #{$brand-accent};
+  --dc-warm: #{$brand-warm};
+
+  /* 品牌渐变 */
+  --dc-gradient: linear-gradient(135deg, #{$brand-primary} 0%, #{$brand-accent} 100%);
+  --dc-gradient-soft: linear-gradient(135deg, #ecfdf5 0%, #f0fdfa 50%, #ecfeff 100%);
+  --dc-gradient-dark: linear-gradient(135deg, #1a2332 0%, #243447 50%, #0f3d3e 100%);
+
+  /* 全局圆角 */
+  --dc-radius-xs: 4px;
+  --dc-radius-sm: 8px;
+  --dc-radius-md: 12px;
+  --dc-radius-lg: 16px;
+  --dc-radius-xl: 24px;
+  --dc-radius-2xl: 32px;
+
+  /* 阴影层级 — 清新柔和 */
+  --dc-shadow-xs: 0 1px 2px rgba(16, 185, 129, 0.04);
+  --dc-shadow-sm: 0 1px 3px rgba(0, 0, 0, 0.04), 0 1px 2px rgba(16, 185, 129, 0.03);
+  --dc-shadow-md: 0 4px 12px rgba(0, 0, 0, 0.05), 0 2px 4px rgba(16, 185, 129, 0.04);
+  --dc-shadow-lg: 0 12px 24px -4px rgba(0, 0, 0, 0.06), 0 4px 8px rgba(16, 185, 129, 0.04);
+  --dc-shadow-xl: 0 20px 40px -8px rgba(0, 0, 0, 0.08), 0 8px 16px rgba(16, 185, 129, 0.03);
+
+  /* 字体 — 独特而清新 */
+  --dc-font-display: 'Outfit', 'Noto Sans SC', sans-serif;
+  --dc-font-sans: 'Noto Sans SC', 'Outfit', -apple-system, BlinkMacSystemFont, sans-serif;
+  --dc-font-mono: 'JetBrains Mono', 'Fira Code', monospace;
+
+  /* 侧边栏 */
+  --sidebar-bg: #{$menuBg};
+  --sidebar-text: #{$menuText};
+  --menu-hover: #{$menuHover};
+
+  /* 导航栏 */
+  --navbar-bg: rgba(255, 255, 255, 0.85);
+  --navbar-text: #374151;
+  --navbar-border: #e5e7eb;
+
+  /* 页面底色 */
+  --page-bg: #f8fafb;
+
+  /* splitpanes */
+  --splitpanes-default-bg: #ffffff;
+}
+
+// ══════════════════════════════════════════════
+// 暗黑模式变量
+// ══════════════════════════════════════════════
+html.dark {
+  /* 默认通用 */
+  --el-bg-color: #111c27;
+  --el-bg-color-overlay: #1a2332;
+  --el-bg-color-page: #0d1620;
+  --el-text-color-primary: #ecfdf5;
+  --el-text-color-regular: #d1d5db;
+  --el-border-color: #2d3f50;
+  --el-border-color-light: #2d3f50;
+  --el-border-color-lighter: #243447;
+  --el-fill-color: #1e3040;
+  --el-fill-color-light: #1a2b3a;
+
+  /* primary */
+  --primary-bg: #0d3d2e;
+
+  /* 侧边栏 */
+  --sidebar-bg: #0d1620;
+  --sidebar-text: #d1d5db;
+  --menu-hover: #1e3040;
+  --menu-active-text: #{$menuActiveText};
+
+  /* 顶部导航栏 */
+  --navbar-bg: rgba(17, 28, 39, 0.92);
+  --navbar-text: #ecfdf5;
+  --navbar-hover: #1e3040;
+  --navbar-border: #2d3f50;
+
+  /* 页面底色 */
+  --page-bg: #0d1620;
+
+  /* 标签栏 */
+  --tags-bg: #111c27;
+  --tags-item-bg: #1a2332;
+  --tags-item-border: #2d3f50;
+  --tags-item-text: #d1d5db;
+  --tags-item-hover: #243447;
+  --tags-close-hover: #374151;
+
+  /* splitpanes */
+  --splitpanes-bg: #111c27;
+  --splitpanes-border: #2d3f50;
+  --splitpanes-splitter-bg: #1a2332;
+  --splitpanes-splitter-hover-bg: #243447;
+
+  /* blockquote */
+  --blockquote-bg: #1a2332;
+  --blockquote-border: #2d3f50;
+  --blockquote-text: #d1d5db;
+
+  /* Cron */
+  --cron-border: #2d3f50;
+
+  /* splitpanes default-theme */
+  --splitpanes-default-bg: #111c27;
+
+  /* 侧边栏菜单覆盖 */
+  .sidebar-container {
+    .el-menu-item:not(.is-active), .menu-title {
+      color: var(--el-text-color-regular);
+    }
+    & .theme-dark .nest-menu .el-sub-menu>.el-sub-menu__title,
+    & .theme-dark .el-sub-menu .el-menu-item {
+      background-color: var(--el-bg-color) !important;
+    }
+  }
+
+  .topmenu-container {
+    .el-menu-item,
+    .el-sub-menu .el-sub-menu__title {
+      color: var(--el-text-color-regular) !important;
+    }
+  }
+
+  .topbar-menu.el-menu--horizontal > .el-sub-menu .el-sub-menu__title{
+    color: var(--el-text-color-regular) !important;
+  }
+
+  /* 顶部栏栏菜单覆盖 */
+  .el-menu--horizontal {
+    .el-menu-item, .el-sub-menu {
+      &:not(.is-disabled) {
+        &:hover,
+        &:focus {
+          background-color: var(--navbar-hover) !important;
+          .el-sub-menu__title {
+            background-color: var(--navbar-hover) !important;
+          }
+        }
+      }
+    }
+  }
+
+  /* 分割窗格覆盖 */
+  .splitpanes {
+    background-color: var(--splitpanes-bg);
+
+    .splitpanes__pane {
+      background-color: var(--splitpanes-bg);
+      border-color: var(--splitpanes-border);
+    }
+
+    .splitpanes__splitter {
+      background-color: var(--splitpanes-splitter-bg);
+      border-color: var(--splitpanes-border);
+
+      &:hover {
+        background-color: var(--splitpanes-splitter-hover-bg);
+      }
+
+      &:before,
+      &:after {
+        background-color: var(--splitpanes-border);
+      }
+    }
+  }
+
+  /* 按钮样式覆盖 */
+  .el-button--primary.is-plain {
+    background-color: var(--primary-bg);
+    border: 1px solid var(--el-color-primary-light-2);
+    color: var(--el-color-primary-light-2);
+
+    &:hover {
+      background-color: var(--el-button-hover-bg-color);
+      border-color: var(--el-button-hover-border-color);
+      color: var(--el-button-hover-text-color);
+    }
+
+    &.is-disabled {
+      background-color: var(--link-active-bg-color);
+      border-color: var(--el-color-primary-light-3);
+      color: var(--el-color-primary-light-3);
+      opacity: 0.5;
+    }
+  }
+
+  /* primary tag 样式覆盖 */
+  .el-tag--primary {
+    background-color: var(--primary-bg);
+    border: 1px solid var(--el-border-color-light);
+    color: var(--el-color-primary);
+  }
+
+  /* 表格样式覆盖 */
+  .el-table {
+    --el-table-header-bg-color: var(--el-bg-color-overlay) !important;
+    --el-table-header-text-color: var(--el-text-color-regular) !important;
+    --el-table-border-color: var(--el-border-color-light) !important;
+    --el-table-row-hover-bg-color: var(--el-bg-color-overlay) !important;
+
+    .el-table__header-wrapper, .el-table__fixed-header-wrapper {
+      th {
+        background-color: var(--el-bg-color-overlay, #f8f8f9) !important;
+        color: var(--el-text-color-regular, #515a6e);
+      }
+    }
+  }
+
+  /* 树组件高亮样式覆盖 */
+  .el-tree {
+    .el-tree-node.is-current > .el-tree-node__content {
+      background-color: var(--el-bg-color-overlay) !important;
+      color: var(--el-color-primary);
+    }
+
+    .el-tree-node__content:hover {
+      background-color: var(--el-bg-color-overlay);
+    }
+  }
+
+  /* 下拉菜单样式覆盖 */
+  .el-dropdown-menu__item:not(.is-disabled):focus, .el-dropdown-menu__item:not(.is-disabled):hover{
+    background-color: var(--navbar-hover) !important;
+  }
+
+  /* blockquote样式覆盖 */
+  blockquote {
+    background-color: var(--blockquote-bg) !important;
+    border-left-color: var(--blockquote-border) !important;
+    color: var(--blockquote-text) !important;
+  }
+
+  /* 时间表达式标题样式覆盖 */
+  .popup-result .title {
+    background: var(--cron-border);
+  }
+
+  /* 底部版权样式覆盖 */
+  .copyright {
+    background-color: var(--el-bg-color) !important;
+    color: var(--el-text-color-regular) !important;
+    border-top: 1px solid var(--el-bg-color) !important;
+  }
+}

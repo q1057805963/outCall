@@ -1,0 +1,365 @@
+// ══════════════════════════════════════════════
+// Element Plus 样式覆写 — 清新自然风
+// ══════════════════════════════════════════════
+
+// ── 面包屑 ──
+.el-breadcrumb__inner,
+.el-breadcrumb__inner a {
+  font-weight: 400 !important;
+}
+
+// ── 上传 ──
+.el-upload {
+  input[type="file"] {
+    display: none !important;
+  }
+}
+
+.el-upload__input {
+  display: none;
+}
+
+// ── 单元格标签 ──
+.cell {
+  .el-tag {
+    margin-right: 0px;
+  }
+}
+
+.small-padding {
+  .cell {
+    padding-left: 5px;
+    padding-right: 5px;
+  }
+}
+
+.fixed-width {
+  .el-button--mini {
+    padding: 7px 10px;
+    width: 60px;
+  }
+}
+
+.status-col {
+  .cell {
+    padding: 0 10px;
+    text-align: center;
+
+    .el-tag {
+      margin-right: 0px;
+    }
+  }
+}
+
+// ── 对话框 ──
+.el-dialog {
+  transform: none;
+  left: 0;
+  position: relative;
+  margin: 0 auto;
+  border-radius: var(--dc-radius-lg, 16px) !important;
+  overflow: hidden;
+  box-shadow: var(--dc-shadow-xl) !important;
+  border: 1px solid var(--el-border-color-lighter, rgba(16, 185, 129, 0.08));
+}
+
+.el-dialog__header {
+  border-bottom: 1px solid var(--el-border-color-lighter, #f0f0f0);
+  padding: 18px 24px !important;
+  background: var(--dc-gradient-soft, linear-gradient(135deg, #ecfdf5 0%, #f0fdfa 50%, #ecfeff 100%));
+}
+
+.el-dialog__title {
+  font-weight: 700;
+  font-size: 16px;
+  font-family: var(--dc-font-display);
+  letter-spacing: -0.01em;
+}
+
+.el-dialog__body {
+  padding: 20px 24px !important;
+}
+
+// ── 上传容器 ──
+.upload-container {
+  .el-upload {
+    width: 100%;
+
+    .el-upload-dragger {
+      width: 100%;
+      height: 200px;
+      border-radius: var(--dc-radius-md, 12px);
+      border: 2px dashed var(--el-border-color, #dcdfe6);
+      transition: all 0.3s ease;
+      background: var(--el-bg-color-page);
+
+      &:hover {
+        border-color: var(--dc-brand, #10b981);
+        background: rgba(16, 185, 129, 0.02);
+      }
+    }
+  }
+}
+
+// ── 下拉菜单 ──
+.el-dropdown-menu {
+  border-radius: var(--dc-radius-md, 12px) !important;
+  box-shadow: var(--dc-shadow-lg) !important;
+  border: 1px solid var(--el-border-color-lighter, rgba(16, 185, 129, 0.08)) !important;
+  backdrop-filter: blur(12px);
+
+  a {
+    display: block
+  }
+}
+
+// ── 日期选择器修复 ──
+.el-range-editor.el-input__inner {
+  display: inline-flex !important;
+}
+
+.el-range-separator {
+  box-sizing: content-box;
+}
+
+// ── 菜单折叠 ──
+.el-menu--collapse
+  > div
+  > .el-submenu
+  > .el-submenu__title
+  .el-submenu__icon-arrow {
+  display: none;
+}
+
+.el-dropdown .el-dropdown-link{
+  color: var(--el-color-primary) !important;
+}
+
+// ══════════════════════════════════════════════
+// 按钮系统 — 清新圆润
+// ══════════════════════════════════════════════
+.el-button {
+  border-radius: var(--dc-radius-sm, 8px) !important;
+  font-weight: 500;
+  font-family: var(--dc-font-sans);
+  transition: all 0.25s cubic-bezier(0.4, 0, 0.2, 1) !important;
+  letter-spacing: 0.01em;
+
+  &--primary {
+    box-shadow: 0 2px 8px rgba(16, 185, 129, 0.2);
+
+    &:hover {
+      box-shadow: 0 4px 16px rgba(16, 185, 129, 0.3);
+      transform: translateY(-1px);
+    }
+
+    &:active {
+      transform: translateY(0);
+    }
+  }
+
+  &--success {
+    box-shadow: 0 2px 8px rgba(34, 197, 94, 0.2);
+
+    &:hover {
+      box-shadow: 0 4px 16px rgba(34, 197, 94, 0.3);
+      transform: translateY(-1px);
+    }
+  }
+
+  &--danger {
+    box-shadow: 0 2px 8px rgba(239, 68, 68, 0.2);
+
+    &:hover {
+      box-shadow: 0 4px 16px rgba(239, 68, 68, 0.3);
+      transform: translateY(-1px);
+    }
+  }
+
+  &--warning {
+    box-shadow: 0 2px 8px rgba(245, 158, 11, 0.2);
+
+    &:hover {
+      box-shadow: 0 4px 16px rgba(245, 158, 11, 0.3);
+      transform: translateY(-1px);
+    }
+  }
+}
+
+// ══════════════════════════════════════════════
+// 标签 — 柔和胶囊
+// ══════════════════════════════════════════════
+.el-tag {
+  border-radius: var(--dc-radius-sm, 8px) !important;
+  font-weight: 500;
+  font-size: 12px;
+  letter-spacing: 0.02em;
+}
+
+// ══════════════════════════════════════════════
+// 表格 — 清爽无边框
+// ══════════════════════════════════════════════
+.el-table {
+  border-radius: var(--dc-radius-md, 12px) !important;
+  overflow: hidden;
+  box-shadow: var(--dc-shadow-sm);
+  border: none !important;
+  font-family: var(--dc-font-sans);
+
+  &::before, &::after {
+    display: none !important;
+  }
+
+  // 表头
+  .el-table__header-wrapper {
+    th.el-table__cell {
+      background: var(--el-bg-color-page, #f8fafb) !important;
+      color: var(--el-text-color-regular);
+      font-weight: 600;
+      font-size: 12.5px;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      height: 48px;
+      padding: 0;
+      border-bottom: 2px solid rgba(16, 185, 129, 0.1);
+      
+      &:first-child {
+        border-top-left-radius: var(--dc-radius-md, 12px);
+      }
+      
+      &:last-child {
+        border-top-right-radius: var(--dc-radius-md, 12px);
+      }
+    }
+  }
+
+  // 表体
+  .el-table__body-wrapper {
+    .el-table__body {
+      td.el-table__cell {
+        padding: 14px 0;
+        border-bottom: 1px solid var(--el-border-color-lighter, #f1f5f9);
+        color: var(--el-text-color-primary);
+        font-size: 14px;
+        transition: background-color 0.2s ease;
+      }
+
+      tr.el-table__row--striped td {
+        background-color: rgba(16, 185, 129, 0.02) !important;
+      }
+
+      tr:hover {
+        td.el-table__cell {
+          background-color: rgba(16, 185, 129, 0.04) !important;
+        }
+      }
+
+      // 最后一行无底线
+      tr:last-child td.el-table__cell {
+        border-bottom: none;
+      }
+    }
+  }
+
+  &.el-table--border {
+    border: 1px solid var(--el-border-color-lighter) !important;
+    
+    .el-table__cell {
+      border-right: none !important;
+    }
+    
+    th.el-table__cell {
+      border-bottom: 2px solid rgba(16, 185, 129, 0.1) !important;
+    }
+  }
+}
+
+// ══════════════════════════════════════════════
+// 卡片 — 柔和浮层
+// ══════════════════════════════════════════════
+.el-card {
+  border-radius: var(--dc-radius-md, 12px) !important;
+  border: 1px solid rgba(16, 185, 129, 0.06);
+  box-shadow: var(--dc-shadow-sm) !important;
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  overflow: hidden;
+
+  &:hover {
+    box-shadow: var(--dc-shadow-md) !important;
+    border-color: rgba(16, 185, 129, 0.12);
+  }
+}
+
+// ── 输入框 ──
+.el-input__wrapper {
+  border-radius: var(--dc-radius-sm, 8px) !important;
+  transition: all 0.25s ease !important;
+
+  &:hover {
+    box-shadow: 0 0 0 1px rgba(16, 185, 129, 0.3) inset !important;
+  }
+
+  &.is-focus {
+    box-shadow: 0 0 0 1px var(--dc-brand) inset, 0 0 0 3px rgba(16, 185, 129, 0.1) !important;
+  }
+}
+
+// ── 选择器 ──
+.el-select .el-select__wrapper {
+  border-radius: var(--dc-radius-sm, 8px) !important;
+}
+
+// ── 消息框 ──
+.el-message-box {
+  border-radius: var(--dc-radius-lg, 16px) !important;
+  box-shadow: var(--dc-shadow-xl) !important;
+  border: 1px solid rgba(16, 185, 129, 0.06);
+}
+
+// ── 气泡确认框 ──
+.el-popconfirm {
+  border-radius: var(--dc-radius-md, 12px) !important;
+}
+
+// ── 分页器 ──
+.el-pagination {
+  .el-pager li {
+    border-radius: var(--dc-radius-xs, 4px);
+    transition: all 0.2s ease;
+    
+    &.is-active {
+      background: var(--dc-brand) !important;
+      box-shadow: 0 2px 8px rgba(16, 185, 129, 0.25);
+    }
+  }
+}
+
+// ── 消息提示 ──
+.el-message {
+  border-radius: var(--dc-radius-md, 12px) !important;
+  box-shadow: var(--dc-shadow-lg) !important;
+  border: none !important;
+  backdrop-filter: blur(12px);
+}
+
+// ── 通知 ──
+.el-notification {
+  border-radius: var(--dc-radius-md, 12px) !important;
+  box-shadow: var(--dc-shadow-lg) !important;
+}
+
+// ── 抽屉 ──
+.el-drawer {
+  box-shadow: var(--dc-shadow-xl) !important;
+}
+
+// ── 弹窗遮罩 ──
+.el-overlay {
+  backdrop-filter: blur(4px);
+}
+
+// ── 开关 ──
+.el-switch.is-checked .el-switch__core {
+  border-color: var(--dc-brand);
+  background-color: var(--dc-brand);
+}
